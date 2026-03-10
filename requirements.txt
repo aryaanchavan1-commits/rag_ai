@@ -1,0 +1,44 @@
+# Core RAG Dependencies
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-groq>=0.2.0
+pypdf>=5.0.0
+chromadb>=0.5.0
+
+# Advanced Embeddings 2026
+sentence-transformers>=3.0.0
+huggingface-hub>=0.25.0
+
+# Multi-modal Processing (Images + PDFs)
+pillow>=11.0.0
+pdf2image>=1.17.0
+pytesseract>=0.3.10
+
+# Groq & LLM
+groq>=0.15.0
+
+# Vector Store & Search
+pymupdf>=1.25.0
+rank-bm25>=0.2.2
+
+# Text Processing
+nltk>=3.9
+spacy>=3.8
+unstructured>=0.16.0
+
+# Voice & Audio
+pyttsx3>=0.2.0
+pyaudio>=0.2.14
+
+# Utilities
+python-dotenv>=1.0.0
+tiktoken>=0.8.0
+faiss-cpu>=1.8.0
+numpy>=1.26.0
+streamlit>=1.40.0
+gradio>=5.0.0
+
+# Advanced 2026 Features
+torch>=2.5.0
+transformers>=4.46.0
+accelerate>=0.35.0
